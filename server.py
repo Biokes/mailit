@@ -1,10 +1,12 @@
 import base64
 import os
 import tempfile
+from dotenv import load_dotenv
 
 import yagmail
 from flask import Flask, jsonify, request
 
+load_dotenv() 
 app = Flask(__name__)
 
 GMAIL_USER     = os.environ.get("GMAIL_USER")
